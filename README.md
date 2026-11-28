@@ -31,9 +31,9 @@
     <td width="38%" valign="top">
       <p><code>LIVE SIGNAL</code></p>
       <p>
-        <strong>8</strong> repositories<br/>
-        <strong>11</strong> stars<br/>
-        <strong>133</strong> contributions<br/>
+        <strong>6</strong> repositories<br/>
+        <strong>9</strong> stars<br/>
+        <strong>41</strong> contributions<br/>
         <strong>3</strong> followers
       </p>
     </td>
@@ -58,7 +58,7 @@
   <img src="https://skillicons.dev/icons?i=c,python,javascript,typescript,html,css,react,vite,tailwind,nodejs,kotlin,firebase,sqlite,git,github,vscode&theme=dark" alt="Tech Stack Icons"/>
 </p>
 
-<p align="center"><sub>HTML · TypeScript · JavaScript · Python · CSS · Kotlin · chosen for the problem, not the hype</sub></p>
+<p align="center"><sub>TypeScript · Python · JavaScript · Kotlin · CSS · HTML · chosen for the problem, not the hype</sub></p>
 
 <p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
 
@@ -76,19 +76,19 @@
       <p><sub>JavaScript · ⭐ 4</sub></p>
     </td>
     <td width="25%" valign="top">
-      <p><strong><a href="https://github.com/itzstebin/priyo-smp-tracker">priyo-smp-tracker</a></strong></p>
-      <p>Live Auction House browser, candlestick price graphs, and flipping radar for Priyo SMP.</p>
-      <p><sub>HTML · ⭐ 1 · <a href="https://priyo-smp-tracker.vercel.app">Live</a></sub></p>
-    </td>
-    <td width="25%" valign="top">
       <p><strong><a href="https://github.com/itzstebin/Mail-Hunter">Mail-Hunter</a></strong></p>
       <p>React/Vite investigation workspace + native Kotlin Android app backed by Firebase &amp; Gmail Watch.</p>
       <p><sub>TypeScript · ⭐ 1 · <a href="https://mail-hunter.vercel.app">Live</a></sub></p>
     </td>
     <td width="25%" valign="top">
-      <p><strong><a href="https://github.com/itzstebin/Shanks">Shanks (CybroatriX)</a></strong></p>
-      <p>CybroatriX web platform built with React, TypeScript, Vite, Framer Motion, and Firebase.</p>
-      <p><sub>TypeScript · ⭐ 1</sub></p>
+      <p><strong><a href="https://github.com/itzstebin/Guess-the-Number-Game">Guess-the-Number</a></strong></p>
+      <p>Early Python CLI guessing game project from my programming fundamentals journey.</p>
+      <p><sub>Python · ⭐ 1</sub></p>
+    </td>
+    <td width="25%" valign="top">
+      <p><strong><a href="https://github.com/itzstebin/Quantum-Enhanced-Adaptive-Urban-Traffic-Optimization">Quantum Traffic</a></strong></p>
+      <p>Hybrid Quantum-Classical platform for adaptive traffic signal optimization using QUBO &amp; QAOA, with real-time congestion handling,…</p>
+      <p><sub>Python · ⭐ 1</sub></p>
     </td>
   </tr>
 </table>
@@ -105,7 +105,7 @@
 
 <picture><img src="./assets/wow-profile/heatmap.svg" width="100%" alt="52-week contribution energy field"></picture>
 
-<p align="center"><sub>0 day current streak · 4 day longest streak · 22 active days</sub></p>
+<p align="center"><sub>0 day current streak · 3 day longest streak · 14 active days</sub></p>
 
 <details>
 <summary><b>✨ 3D Contribution Skyline &amp; Contribution Snake (Auto-Updated)</b></summary>

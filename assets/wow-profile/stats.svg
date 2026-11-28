@@ -43,17 +43,17 @@
 <rect x="28" y="48" width="202" height="72" rx="11" fill="#0b1326" stroke="#1b2e54" stroke-width="1"/>
 <circle class="s-dot" cx="212" cy="66" r="3" fill="#60a5fa" style="animation-delay:-0.00s;"/>
 <text x="44" y="70" fill="#52698c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1">YEARLY COMMITS</text>
-<text x="44" y="100" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700">133</text>
+<text x="44" y="100" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700">41</text>
 <text x="214" y="100" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">last 12 months</text>
 <rect x="242" y="48" width="202" height="72" rx="11" fill="#0b1326" stroke="#1b2e54" stroke-width="1"/>
 <circle class="s-dot" cx="426" cy="66" r="3" fill="#60a5fa" style="animation-delay:-0.55s;"/>
 <text x="258" y="70" fill="#52698c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1">ACTIVE DAYS</text>
-<text x="258" y="100" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700">22</text>
+<text x="258" y="100" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700">14</text>
 <text x="428" y="100" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">days shipped</text>
 <rect x="456" y="48" width="202" height="72" rx="11" fill="#0b1326" stroke="#1b2e54" stroke-width="1"/>
 <circle class="s-dot" cx="640" cy="66" r="3" fill="#60a5fa" style="animation-delay:-1.10s;"/>
 <text x="472" y="70" fill="#52698c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1">LONGEST STREAK</text>
-<text x="472" y="100" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700">4d</text>
+<text x="472" y="100" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700">3d</text>
 <text x="642" y="100" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10">consecutive run</text>
 <rect x="670" y="48" width="202" height="72" rx="11" fill="#0b1326" stroke="#1b2e54" stroke-width="1"/>
 <circle class="s-dot" cx="854" cy="66" r="3" fill="#60a5fa" style="animation-delay:-1.65s;"/>

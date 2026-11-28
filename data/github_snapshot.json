@@ -8,7 +8,7 @@
     "blog": null,
     "location": null,
     "hireable": true,
-    "public_repos": 8,
+    "public_repos": 6,
     "followers": 3,
     "following": 9
   },
@@ -43,28 +43,6 @@
         "CSS": 43836,
         "HTML": 26003,
         "Python": 8168
-      }
-    },
-    {
-      "name": "priyo-smp-tracker",
-      "html_url": "https://github.com/itzstebin/priyo-smp-tracker",
-      "description": null,
-      "homepage": "https://priyo-smp-tracker.vercel.app",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "fork": false,
-      "language": "HTML",
-      "topics": [],
-      "created_at": "2026-11-14T06:51:22Z",
-      "pushed_at": "2026-11-14T09:43:17Z",
-      "updated_at": "2026-11-14T07:41:40Z",
-      "languages": {
-        "HTML": 5211551,
-        "JavaScript": 384369,
-        "CSS": 17690,
-        "Python": 10040,
-        "Dockerfile": 242,
-        "Procfile": 26
       }
     },
     {
@@ -135,31 +113,10 @@
       "language": "Python",
       "topics": [],
       "created_at": "2026-08-14T06:15:07Z",
-      "pushed_at": "2026-11-28T01:15:22Z",
+      "pushed_at": "2026-11-28T15:04:09Z",
       "updated_at": "2026-11-25T10:54:29Z",
       "languages": {
         "Python": 116172
-      }
-    },
-    {
-      "name": "Shanks",
-      "html_url": "https://github.com/itzstebin/Shanks",
-      "description": null,
-      "homepage": null,
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "fork": false,
-      "language": "TypeScript",
-      "topics": [],
-      "created_at": "2026-08-01T09:02:12Z",
-      "pushed_at": "2026-08-15T03:37:09Z",
-      "updated_at": "2026-08-24T05:54:50Z",
-      "languages": {
-        "TypeScript": 158597,
-        "CSS": 11261,
-        "PLpgSQL": 9906,
-        "JavaScript": 2898,
-        "HTML": 1344
       }
     },
     {
@@ -181,10 +138,10 @@
     }
   ],
   "contributions": {
-    "total_year": 133,
-    "longest_streak": 4,
+    "total_year": 41,
+    "longest_streak": 3,
     "current_streak": 0,
-    "active_days": 22,
+    "active_days": 14,
     "days": [
       {
         "date": "2025-11-23",
@@ -1443,23 +1400,23 @@
       },
       {
         "date": "2026-08-01",
-        "count": 5,
-        "level": 2
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-02",
-        "count": 20,
-        "level": 4
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-03",
-        "count": 13,
-        "level": 4
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-04",
-        "count": 30,
-        "level": 4
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-05",
@@ -1478,13 +1435,13 @@
       },
       {
         "date": "2026-08-08",
-        "count": 17,
-        "level": 4
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-09",
-        "count": 4,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-10",
@@ -1513,8 +1470,8 @@
       },
       {
         "date": "2026-08-15",
-        "count": 2,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-08-16",
@@ -1559,7 +1516,7 @@
       {
         "date": "2026-08-24",
         "count": 6,
-        "level": 2
+        "level": 3
       },
       {
         "date": "2026-08-25",
@@ -1689,7 +1646,7 @@
       {
         "date": "2026-09-19",
         "count": 4,
-        "level": 1
+        "level": 2
       },
       {
         "date": "2026-09-20",
@@ -1968,8 +1925,8 @@
       },
       {
         "date": "2026-11-14",
-        "count": 1,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-11-15",
@@ -2024,7 +1981,7 @@
       {
         "date": "2026-11-25",
         "count": 11,
-        "level": 3
+        "level": 4
       },
       {
         "date": "2026-11-26",
