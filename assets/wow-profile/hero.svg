@@ -174,7 +174,7 @@
 <text x="470" y="402" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28" font-weight="700">41</text>
 <circle class="p-row" cx="663" cy="363" r="3.2" fill="#f97316" style="animation-delay:-1.0s;"/>
 <text x="695" y="366" fill="#52698c" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.8">FOLLOWERS</text>
-<text x="695" y="402" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28" font-weight="700">3</text>
+<text x="695" y="402" fill="#f1f5f9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="28" font-weight="700">4</text>
 </g>
 <rect x="1" y="1" width="898" height="432" rx="18" fill="none" stroke="#1b2e54" stroke-width="1.5"/>
 </svg>

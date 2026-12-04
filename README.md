@@ -34,7 +34,7 @@
         <strong>6</strong> repositories<br/>
         <strong>9</strong> stars<br/>
         <strong>41</strong> contributions<br/>
-        <strong>3</strong> followers
+        <strong>4</strong> followers
       </p>
     </td>
   </tr>
